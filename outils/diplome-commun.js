@@ -77,7 +77,8 @@ function verifier(D) {
   // Compétences : bloc connu, et le moteur doit retrouver ce bloc par le préfixe le plus long
   D.competences.forEach((c) => {
     exiger(blocs.includes(c.bloc), "compétence " + c.code + " : bloc inconnu « " + c.bloc + " »");
-    exiger(c.code_officiel, "compétence " + c.code + " : code_officiel manquant");
+    exiger("code_officiel" in c, "compétence " + c.code + " : champ code_officiel manquant (null si le texte officiel n'a pas de code)");
+    exiger(c.label, "compétence " + c.code + " : label (intitulé du référentiel) manquant");
     let best = null;
     D.blocs.forEach((b) => { if (c.code.indexOf(b.filtre) === 0 && (!best || b.filtre.length > best.filtre.length)) best = b; });
     const estBlocEntier = blocs.includes(c.code);

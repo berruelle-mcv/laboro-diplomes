@@ -29,11 +29,11 @@
 const DIPLOME = {
   id: "bacpro-mcv",
   nom: "Bac Pro Métiers du Commerce et de la Vente",
-  version: "2026-12-19c",
+  version: "2026-12-19d",
   bibliotheque: {
     reference: "Arrêté du 17 décembre 2018 (NOR MENE1834577A), options A et B — intitulés contrôlés sur ressources.cerpeg.fr/referentiels/bacpro-mcv-referentiel-en-ligne (19/12/2026)",
     sources: ["mcv-91/data/diplome.js (2026-12-10, lots 1 à 6)", "laboro-auto/data/diplome.js (2026-12-10, lots 1 à 6)"],
-    avant: "2nde-fmrc"   // entrée de la bibliothèque qui précède (cursus en 3 ans)
+    avant: ["2nde-fmrc"]   // entrée de la bibliothèque qui précède (cursus en 3 ans)
   },
 
   niveaux: [

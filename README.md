@@ -6,7 +6,7 @@ chaque plateforme reçoit un `data/diplome.js` **généré** avec les profils qu
 | Entrée | État | Profils |
 |---|---|---|
 | `bacpro-mcv` | v 2026-12-19b — bloc 4 détaillé et intitulés officiels validés par Pascal | 1ere-AGEC, Term-AGEC, 1ere-PVOC, Term-PVOC |
-| `2nde-fmrc` | à rédiger avec Pascal | 2nde |
+| `2nde-fmrc` | v 2026-12-19 — texte du vademecum (sept. 2019) mot pour mot, à valider par Pascal | 2nde |
 
 ## Règles
 - **Codes officiels du référentiel** (C2.2 = services associés, C4A.1…, C4B.1…). Les plateformes
@@ -17,6 +17,8 @@ chaque plateforme reçoit un `data/diplome.js` **généré** avec les profils qu
 - Même format que `data/diplome.js` du moteur, plus : `label` (intitulé du référentiel) des
   compétences, `activite` des blocs (référentiel des activités), `intitule_officiel` des épreuves,
   `bibliotheque` (référence réglementaire, sources, entrée précédente du cursus).
+- Quand le texte officiel n'a pas de codes (2nde), codes techniques dans l'ordre du document, `code_officiel: null`.
+- `blocs[].correspondances` : repères officiels vers d'autres entrées (contrôlés par le vérificateur).
 - Les décisions pédagogiques (profils, coefficients, intitulés) sont celles de Pascal.
 
 ## Outils (Node, sans dépendance)

@@ -18,6 +18,13 @@ fichiers.forEach((f) => {
   let D;
   try { D = charger(f); } catch (e) { console.log("❌ " + f + " : illisible (" + e.message + ")"); ko++; return; }
   const r = verifier(D);
+  // Correspondances vers d'autres entrées de la bibliothèque : chaque code doit y exister.
+  (D.blocs || []).forEach((b) => Object.keys(b.correspondances || {}).forEach((cible) => {
+    const fc = path.join(path.dirname(f), cible + ".js");
+    if (!fs.existsSync(fc)) { r.remarques.push("bloc " + b.id + " : entrée « " + cible + " » pas encore dans la bibliothèque (correspondances non contrôlées)"); return; }
+    const C = charger(fc), codes = C.competences.map((c) => c.code);
+    b.correspondances[cible].forEach((code) => { r.controles++; if (!codes.includes(code)) r.erreurs.push("bloc " + b.id + " : « " + code + " » absent de " + cible); });
+  }));
   afficher(path.basename(f) + " (" + D.id + " " + D.version + ")", r);
   if (r.erreurs.length) ko++;
 });
