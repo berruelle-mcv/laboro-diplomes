@@ -20,7 +20,7 @@
 const DIPLOME = {
   id: "2nde-fmrc",
   nom: "Seconde professionnelle — Famille des métiers de la relation client",
-  version: "2026-12-19b",
+  version: "2026-12-19c",
   bibliotheque: {
     reference: "Vademecum « Ressources pour la classe de seconde professionnelle — Famille des métiers de la relation client », septembre 2019, p. 6-9",
     codes: "RC1 à RC3.3 : codes techniques LABORO (le texte officiel n'en a pas), dans l'ordre du document",
@@ -81,8 +81,11 @@ const DIPLOME = {
   },
 
   // Paliers = difficulté des missions (outil LABORO, pas une notion officielle).
-  // Décision de Pascal (19/12/2026) : paliers 1 et 2 seulement en 2nde (élèves débutants, souvent fragiles).
-  paliers: [1, 2],
+  // Décisions de Pascal (19/12/2026) : parcours de base aux paliers 1 et 2 ; palier 3 = missions « défi »
+  // FACULTATIVES (différenciation, ouvertes après le palier 2). Le degré Expert exige partout une mission
+  // de palier ≥ 3 : sans missions « défi », une 2nde plafonne à Averti. Rien ne dépend du niveau d'un
+  // établissement : LABORO doit pouvoir être adopté ailleurs (autres lycées, AFPA, GRETA…).
+  paliers: [1, 2, 3],
   palier_reserve: {},
 
   // « 2nde » : valeur portée aujourd'hui par les missions de 2nde de LABORO Sport & Outdoor.
