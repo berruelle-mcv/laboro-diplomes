@@ -21,9 +21,14 @@ chaque plateforme reçoit un `data/diplome.js` **généré** avec les profils qu
 - `blocs[].correspondances` : repères officiels vers d'autres entrées (contrôlés par le vérificateur).
 - Les décisions pédagogiques (profils, coefficients, intitulés) sont celles de Pascal.
 
+## Grilles d'évaluation officielles
+`grilles/<diplome>.js` : critères, indicateurs et descripteurs des 4 degrés de maîtrise, mot pour mot,
+rattachés aux compétences de l'entrée. Bac Pro MCV : E31 et E32 (CCF, 2022) ; à compléter : E33, E2 A et B.
+
 ## Outils (Node, sans dépendance)
 ```bash
 node outils/verifier-diplome.js                       # vérifie toutes les entrées
+node outils/verifier-grilles.js                       # vérifie les grilles d'évaluation
 node outils/generer-diplome.js --diplome bacpro-mcv --profils 1ere-AGEC,Term-AGEC [--banque PVOC]
 node outils/generer-diplome.js --reglages reglages.json   # { "id", "diplome": { "bibliotheque", "profils", "options_banque" } }
 node tests/equivalence-actuels.js <mcv-91> <laboro-auto>  # bibliothèque ≡ fichiers en production ?
