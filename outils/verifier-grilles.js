@@ -24,12 +24,17 @@ fs.readdirSync(dossier).filter((f) => f.endsWith(".js")).forEach((f) => {
     Object.values(ed.blocs_par_option || {}).forEach((l) => l.forEach((b) => { if (!blocs.includes(b)) blocs.push(b); }));
     const attendues = D.competences.filter((c) => blocs.includes(c.bloc)).map((c) => c.code);
     e.criteres.forEach((c, i) => {
-      const nom = e.id + " critère " + (i + 1);
+      const nom = e.id + (e.situation ? " situation " + e.situation : "") + " critère " + (i + 1);
       ok(c.competence === null ? !!c.rubrique : attendues.includes(c.competence), nom + " : compétence « " + c.competence + " » hors des blocs de l'épreuve");
       ok(c.critere && c.indicateurs !== undefined, nom + " : critère manquant");
       ok(Array.isArray(c.descripteurs) && c.descripteurs.length === G.degres.length && c.descripteurs.every((d) => d && d.trim()), nom + " : " + G.degres.length + " descripteurs attendus");
     });
-    attendues.forEach((code) => ok(e.criteres.some((c) => c.competence === code), e.id + " : aucune ligne pour " + code));
+    e.__attendues = attendues;
+  });
+  // Couverture par épreuve (toutes situations confondues)
+  [...new Set(G.epreuves.map((e) => e.id))].forEach((id) => {
+    const parts = G.epreuves.filter((e) => e.id === id), att = parts[0].__attendues || [];
+    att.forEach((code) => ok(parts.some((e) => e.criteres.some((c) => c.competence === code)), id + " : aucune ligne pour " + code));
   });
   const manquantes = D.epreuves.filter((e) => !G.epreuves.some((x) => x.id === e.id)).map((e) => e.id);
   if (manquantes.length) rem.push("épreuves pas encore saisies : " + manquantes.join(", "));

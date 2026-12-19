@@ -23,7 +23,7 @@ chaque plateforme reçoit un `data/diplome.js` **généré** avec les profils qu
 
 ## Grilles d'évaluation officielles
 `grilles/<diplome>.js` : critères, indicateurs et descripteurs des 4 degrés de maîtrise, mot pour mot,
-rattachés aux compétences de l'entrée. Bac Pro MCV : E31 et E32 (CCF, 2022) ; à compléter : E33, E2 A et B.
+rattachés aux compétences de l'entrée. Bac Pro MCV : E31, E32, E33 situations 1 et 2 (CCF, 2022) ; à compléter : E2 A et B.
 
 ## Outils (Node, sans dépendance)
 ```bash

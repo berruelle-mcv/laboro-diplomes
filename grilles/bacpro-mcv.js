@@ -6,7 +6,8 @@
 //   grilles fournies par Pascal le 19/12/2026 :
 //   - ANNEXE 3 — Grille E31 CCF (2022)
 //   - ANNEXE 6 — Grille E32 CCF (2022)
-//   À compléter : E33 (situations 1 et 2), E2 option A, E2 option B.
+//   - ANNEXE 9 et ANNEXE 10 — Grilles E33 CCF, situations 1 et 2 (2022)
+//   À compléter : E2 option A, E2 option B.
 //
 //   Chaque critère : compétence (code de bacpro-mcv, null pour « Communication »,
 //   évaluée dans chaque grille), critère et indicateurs (page « Critères et
@@ -148,6 +149,121 @@ const GRILLES = {
             "S'exprime avec des approximations concernant la clarté de ses propos et sa communication non verbale",
             "S'exprime clairement et met en œuvre une communication non verbale adaptée",
             "S'exprime clairement, met en oeuvre un vocabulaire et une communication non verbale professionnels et adaptés au contexte de la vente"
+          ] }
+      ]
+    },
+    {
+      id: "E33", situation: 1,
+      intitule_situation: "Phase préparatoire à la mise en œuvre d'une action de FDRC",
+      source: "ANNEXE 9 — Grille d'évaluation, sous-épreuve E33, situation d'évaluation n°1, CCF, 2022",
+      // Dans la grille, les 4 lignes (communication comprise) sont dans la case « Traiter et exploiter l'information ou le contact client ».
+      criteres: [
+        { competence: "C3.1",
+          critere: "Pertinence du choix des sources d'information, des données recueillies et remontées",
+          indicateurs: "Clarté des informations collectées, mobilisation des données internes (SIC) et externes, fiabilité, récence, utilité des sources sélectionnées",
+          descripteurs: [
+            "Ne mobilise pas les sources d'information nécessaires pour recueillir et remonter des données",
+            "Mobilise des sources d'information permettant de recueillir et de remonter des données partielles",
+            "Mobilise des sources internes et externes significatives permettant de recueillir et de remonter des données quantitatives et qualitatives exploitables",
+            "Mobilise des sources internes et externes significatives permettant de recueillir et de remonter des données quantitatives et qualitatives pertinentes dans le cadre de la FDRC"
+          ] },
+        { competence: "C3.1",
+          critere: "Qualité du traitement des sollicitations clients",
+          indicateurs: "Capacité à expliciter sa contribution à la FDRC dans les actions du quotidien, appréciation de l'efficacité de sa pratique",
+          descripteurs: [
+            "Ne traite pas les sollicitations clients",
+            "Traite partiellement les sollicitations clients",
+            "Traite correctement les sollicitations clients et en explicite sa contribution",
+            "Traite judicieusement les sollicitations clients, en explicite sa contribution et la justifie"
+          ] },
+        { competence: "C3.1",
+          critere: "Pertinence des actions proposées",
+          indicateurs: "Faisabilité des 2 actions de FDRC proposées, cohérence avec le contexte et la stratégie commerciale de l'entreprise",
+          descripteurs: [
+            "Ne propose pas d'actions de FDRC",
+            "Propose des actions peu adaptées au contexte",
+            "Propose deux actions dont l'une est pertinente au regard du contexte et de la stratégie commerciale",
+            "Propose deux actions pertinentes au regard du contexte et de la stratégie commerciale"
+          ] },
+        { competence: null, rubrique: "Communication", case_grille: "C3.1",
+          critere: "Qualité de la communication orale et écrite",
+          indicateurs: "Qualité de l'écoute active, de l'argumentation et du vocabulaire professionnel, attractivité du support numérique et structuration de la présentation",
+          descripteurs: [
+            "Communique avec difficulté et ne présente pas de support numérique",
+            "Ne communique pas clairement. Utilise un support numérique peu adapté",
+            "Communique clairement et utilise un support numérique adapté",
+            "Réalise une présentation structurée et professionnelle en utilisant un support numérique adapté et attractif"
+          ] }
+      ]
+    },
+    {
+      id: "E33", situation: 2,
+      intitule_situation: "Présentation de la mise en œuvre de l'action de FDRC retenue",
+      source: "ANNEXE 10 — Grille d'évaluation, sous-épreuve E33, situation d'évaluation n°2, CCF, 2022",
+      // Dans la grille, la ligne « communication » est dans la case « Évaluer les actions de fidélisation… ».
+      criteres: [
+        { competence: "C3.2",
+          critere: "Cohérence du choix des outils de fidélisation de la clientèle et/ou de développement de la relation client avec le contexte",
+          indicateurs: "Choix et mobilisation d'outils de fidélisation et/ou de développement de la relation client, y compris digitaux, en adéquation avec le contexte et le profil client",
+          descripteurs: [
+            "Ne sélectionne pas d'outils de FDRC",
+            "Sélectionne des outils de FDRC en cohérence partielle avec le contexte",
+            "Sélectionne des outils de FDRC cohérents avec le contexte et le profil client",
+            "Sélectionne des outils de FDRC cohérents avec le contexte et le profil client en analysant leur complémentarité"
+          ] },
+        { competence: "C3.2",
+          critere: "Qualité de la contribution à l'opération de FDRC",
+          indicateurs: "Description et compréhension de la finalité du processus, participation à l'organisation de l'évènement et/ou de l'opération",
+          descripteurs: [
+            "N'évoque pas sa contribution à l'action",
+            "Décrit superficiellement sa contribution à l'action",
+            "Décrit correctement sa contribution à l'action",
+            "Analyse sa contribution en explicitant et justifiant son implication dans le processus."
+          ] },
+        { competence: "C3.2",
+          critere: "Opportunité de la proposition de ventes au rebond",
+          indicateurs: "Repérage de situations commerciales favorables induites par l'évènement ou l'opération en face à face ou à distance",
+          descripteurs: [
+            "Ne cherche pas à repérer les opportunités commerciales de ventes au rebond",
+            "Perçoit partiellement les opportunités commerciales de ventes au rebond",
+            "Repère les principales opportunités commerciales de ventes au rebond",
+            "Repère et provoque les opportunités commerciales de ventes au rebond"
+          ] },
+        { competence: "C3.3",
+          critere: "Justesse de l'enrichissement et de l'actualisation du SIC",
+          indicateurs: "Transmission des données collectées au bon interlocuteur, pertinence de l'actualisation et de l'enrichissement des fichiers",
+          descripteurs: [
+            "N'enrichit pas le SIC",
+            "Préconise un enrichissement sommaire du SIC",
+            "Préconise ou réalise un enrichissement adapté du SIC",
+            "Préconise ou réalise un enrichissement adapté et continu du SIC tout au long de l'action de FDRC"
+          ] },
+        { competence: "C3.3",
+          critere: "Pertinence de l'analyse des résultats",
+          indicateurs: "Analyse des performances commerciales : indicateurs quantitatifs et qualitatifs, analyse des difficultés rencontrées et surmontées, analyse des acquis",
+          descripteurs: [
+            "Ne présente ni bilan des acquis ni bilan commercial",
+            "Présente un bilan partiel des acquis et des résultats de l'action de FDRC",
+            "Présente un bilan adapté des acquis et des résultats de l'action de FDRC",
+            "Présente une analyse des acquis et des résultats de l'action de FDRC en utilisant des indicateurs pertinents."
+          ] },
+        { competence: "C3.3",
+          critere: "Intérêt des propositions d'amélioration",
+          indicateurs: "Adéquation des préconisations de remédiation avec le bilan de l'action de FDRC et l'orientation commerciale de l'entreprise",
+          descripteurs: [
+            "Ne préconise pas d'améliorations au regard du bilan de l'action de FDRC",
+            "Préconise des améliorations inadaptées au regard du bilan de l'action de FDRC",
+            "Préconise des améliorations adaptées au regard du bilan de l'action de FDRC",
+            "Préconise des améliorations pertinentes au regard du bilan de l'action de FDRC et de l'orientation commerciale de l'entreprise"
+          ] },
+        { competence: null, rubrique: "Communication", case_grille: "C3.3",
+          critere: "Qualité de la communication orale et écrite",
+          indicateurs: "Qualité de l'écoute active, de l'argumentation et du vocabulaire professionnel, attractivité du support numérique et structuration de la présentation",
+          descripteurs: [
+            "Communique avec difficulté et ne présente pas de support numérique",
+            "Ne communique pas clairement Utilise un support numérique peu adaptée",
+            "Communique clairement, utilise un support numérique adapté",
+            "Réalise une communication structurée et professionnelle en utilisant un support numérique attractif"
           ] }
       ]
     }
