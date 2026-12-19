@@ -29,9 +29,9 @@
 const DIPLOME = {
   id: "bacpro-mcv",
   nom: "Bac Pro Métiers du Commerce et de la Vente",
-  version: "2026-12-19b",
+  version: "2026-12-19c",
   bibliotheque: {
-    reference: "Arrêté du 17 décembre 2018 (NOR MENE1834577A), options A et B",
+    reference: "Arrêté du 17 décembre 2018 (NOR MENE1834577A), options A et B — intitulés contrôlés sur ressources.cerpeg.fr/referentiels/bacpro-mcv-referentiel-en-ligne (19/12/2026)",
     sources: ["mcv-91/data/diplome.js (2026-12-10, lots 1 à 6)", "laboro-auto/data/diplome.js (2026-12-10, lots 1 à 6)"],
     avant: "2nde-fmrc"   // entrée de la bibliothèque qui précède (cursus en 3 ans)
   },
@@ -76,9 +76,9 @@ const DIPLOME = {
     { code: "C2.1",  bloc: "G2",  code_officiel: "C2.1",  label: "Assurer le suivi de la commande du produit et/ou du service" },
     { code: "C2.2",  bloc: "G2",  code_officiel: "C2.2",  label: "Mettre en œuvre le ou les services associés" },
     { code: "C2.3",  bloc: "G2",  code_officiel: "C2.3",  label: "Traiter les retours et les réclamations du client" },
-    { code: "C2.4",  bloc: "G2",  code_officiel: "C2.4",  label: "Mesurer et analyser la satisfaction du client" },
+    { code: "C2.4",  bloc: "G2",  code_officiel: "C2.4",  label: "S'assurer de la satisfaction du client" },
     { code: "C3.1",  bloc: "G3",  code_officiel: "C3.1",  label: "Traiter et exploiter l'information ou le contact client" },
-    { code: "C3.2",  bloc: "G3",  code_officiel: "C3.2",  label: "Contribuer à des actions de fidélisation et de développement de la relation client" },
+    { code: "C3.2",  bloc: "G3",  code_officiel: "C3.2",  label: "Contribuer à des actions de fidélisation de la clientèle et de développement de la relation client" },
     { code: "C3.3",  bloc: "G3",  code_officiel: "C3.3",  label: "Évaluer les actions de fidélisation et de développement de la relation client" },
     { code: "C4A.1", bloc: "G4A", code_officiel: "C4A.1", label: "Assurer les opérations préalables à la vente" },
     { code: "C4A.2", bloc: "G4A", code_officiel: "C4A.2", label: "Rendre l'unité commerciale attractive et fonctionnelle" },
