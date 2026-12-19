@@ -1,6 +1,6 @@
 // Référentiel du Bac Pro MCV, bloc 4, compétence par compétence (compétences détaillées, comportements,
 // résultats attendus, savoirs associés et limites de savoirs, critères d'évaluation du groupe), recopié MOT POUR MOT
-// des captures du référentiel en ligne du CERPEG fournies par Pascal (19/12/2026). Passages masqués sur les captures : signalés [MASQUÉ].
+// des captures du référentiel en ligne du CERPEG fournies par Pascal (19/12/2026). Passages masqués sur les premières captures : complétés par Pascal (18h04-18h05), plus aucun manque.
 // « descripteurs_laboro » : version de travail ; la version validée est dans grilles/bacpro-mcv.js (E2).
 const REFERENTIEL_BLOC4 = {
   "C4A.1": {
@@ -112,8 +112,8 @@ const REFERENTIEL_BLOC4 = {
       { savoir: "Les études en matière de comportement du consommateur, de satisfaction client et de concurrence", limites: ["Les données qualitatives et quantitatives relatives aux clients (besoins, motivations, attitudes, personnalité, variables sociologiques et démographiques)", "Les études de satisfaction client", "Les études de concurrence"] },
       { savoir: "Les bases de données commerciales, les fichiers clients", limites: ["Les logiciels de traitement d'enquêtes, et de gestion de la relation client", "L'exploitation des bases de données dans le contexte donné (développement de la clientèle)"] },
       { savoir: "La segmentation de la clientèle", limites: ["Les méthodes de segmentation de la clientèle (principes, intérêt, critères) dans le contexte de l'unité commerciale"] },
-      { savoir: "Les méthodes et outils de prospection", limites: ["Les méthodes et supports de prospection, les cibles à partir d'une base de données existante, dans le cadre des objectifs fixés par l'unité commerciale (réponse aux besoins d'information ou actions de communication) [SUITE MASQUÉE SUR LA CAPTURE]"] },
-      { savoir: "[LIGNE ÉVENTUELLEMENT MASQUÉE SUR LA CAPTURE — à vérifier]", limites: [] },
+      { savoir: "Les méthodes et outils de prospection", limites: ["Les méthodes et supports de prospection, les cibles à partir d'une base de données existante, dans le cadre des objectifs fixés par l'unité commerciale (réponse aux besoins d'information ou actions de communication)"] },
+      { savoir: "Les logiciels spécifiques", limites: ["Les fonctionnalités des logiciels dans le cadre du développement de la clientèle (ou /pour l'élaboration des supports de communication)"] },
       { savoir: "La communication commerciale (numérique, digitale, omnicanale), ses outils et ses supports", limites: ["Les différentes stratégies de communication", "Les recours à l'outil informatique dans le cadre de la communication numérique, digitale, omnicanale", "Les spécificités de l'identité graphique de l'unité commerciale (charte graphique)", "Les moyens de communication commerciale : publicité, mercatique directe, promotion des ventes, relations publiques, parrainage, mécénat"] },
       { savoir: "Les réseaux sociaux", limites: ["L'utilité/les enjeux de ce mode de communication dans le cadre du développement de la clientèle", "Les notions de « e-réputation » et « e-communauté »", "Les risques liés à l'utilisation des données personnelles (ou à l'exploitation de l'identité personnelle) et les contraintes légales"] },
       { savoir: "La promotion des ventes", limites: ["Les principales techniques, objectifs et mise en œuvre dans un contexte de développement de clientèle"] },
