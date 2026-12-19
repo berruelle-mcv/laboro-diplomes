@@ -1,0 +1,34 @@
+# laboro-diplomes — bibliothèque de diplômes LABORO
+
+Un fichier par diplôme (`diplomes/<id>.js`), écrit une fois, vérifié, puis **jamais recopié à la main** :
+chaque plateforme reçoit un `data/diplome.js` **généré** avec les profils qu'elle garde.
+
+| Entrée | État | Profils |
+|---|---|---|
+| `bacpro-mcv` | v1 (19/12/2026), à valider par Pascal | 1ere-AGEC, Term-AGEC, 1ere-PVOC, Term-PVOC |
+| `2nde-fmrc` | à rédiger avec Pascal | 2nde |
+
+## Règles
+- **Codes officiels du référentiel** (C2.2 = services associés, C4A.1…, C4B.1…). Les plateformes
+  actuelles (MCV, Auto) gardent leurs codes historiques et leur propre `data/diplome.js` : pas de migration.
+- **Structure seulement** (niveaux, options, profils, blocs, compétences, paliers, épreuves).
+  L'habillage (postes, messages, postures) est dans le `data/univers.js` de chaque plateforme.
+- Même format que `data/diplome.js` du moteur, plus : `label` (intitulé du référentiel) et
+  `label_court` (intitulé de la grille) des compétences, `intitule_officiel` des épreuves,
+  `bibliotheque` (référence réglementaire, sources, entrée précédente du cursus).
+- Les décisions pédagogiques (profils, coefficients, intitulés) sont celles de Pascal.
+
+## Outils (Node, sans dépendance)
+```bash
+node outils/verifier-diplome.js                       # vérifie toutes les entrées
+node outils/generer-diplome.js --diplome bacpro-mcv --profils 1ere-AGEC,Term-AGEC [--banque PVOC]
+node outils/generer-diplome.js --reglages reglages.json   # { "id", "diplome": { "bibliotheque", "profils", "options_banque" } }
+node tests/equivalence-actuels.js <mcv-91> <laboro-auto>  # bibliothèque ≡ fichiers en production ?
+```
+- Le générateur vérifie l'entrée puis le fichier produit, écrit dans `sortie/` par défaut et
+  n'écrase rien sans `--remplacer`. En-tête : source, version, empreinte, profils retenus.
+- `--banque` / `options_banque` : options gardées sans profil d'élève, pour que leurs missions
+  restent dans la banque enseignant (ce que fait MCV aujourd'hui avec PVOC).
+- Le test d'équivalence charge le **vrai `js/profil.js`** de chaque dépôt avec l'ancien puis le
+  nouveau diplôme et compare, mission par mission, le coefficient dans le score, le portfolio,
+  l'accueil de Terminale et les champs de profil. Tout écart non prévu le fait échouer.
