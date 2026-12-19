@@ -23,7 +23,7 @@ chaque plateforme reçoit un `data/diplome.js` **généré** avec les profils qu
 
 ## Grilles d'évaluation officielles
 `grilles/<diplome>.js` : critères, indicateurs et descripteurs des 4 degrés de maîtrise, mot pour mot,
-rattachés aux compétences de l'entrée. Bac Pro MCV : E31, E32, E33 situations 1 et 2 (CCF, 2022) ; E2 A et B : critères officiels du référentiel + descripteurs construits par LABORO (`descripteurs_officiels: false`), propres à MCV.
+rattachés aux compétences de l'entrée. Bac Pro MCV : E31, E32, E33 situations 1 et 2 (CCF, 2022) ; **pas de grille d'E2** (elle change à chaque sujet) : « Bloc 4A / 4B — critères du référentiel (évalué à l'E2) » = critères officiels du référentiel + descripteurs construits par LABORO (`type: "criteres_referentiel"`, `descripteurs_officiels: false`), propres à MCV.
 `referentiel/bacpro-mcv-bloc4.js` : référentiel du bloc 4 compétence par compétence (mot pour mot, CERPEG).
 
 ## Outils (Node, sans dépendance)

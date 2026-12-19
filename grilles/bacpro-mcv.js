@@ -7,7 +7,7 @@
 //   - ANNEXE 3 — Grille E31 CCF (2022)
 //   - ANNEXE 6 — Grille E32 CCF (2022)
 //   - ANNEXE 9 et ANNEXE 10 — Grilles E33 CCF, situations 1 et 2 (2022)
-//   - E2 (options A et B) : pas de grille nationale (varie selon les sujets) → critères officiels
+//   - Bloc 4A / 4B — critères du référentiel (évalué à l'E2) : pas de grille nationale (varie selon les sujets) → critères officiels
 //     du groupe (référentiel) + descripteurs construits par LABORO (descripteurs_officiels: false),
 //     validés par Pascal le 19/12/2026 pour le Bac Pro MCV.
 //
@@ -270,7 +270,10 @@ const GRILLES = {
       ]
     },
     {
-      id: "E2", option: "AGEC",
+      id: "E2", option: "AGEC",   // « id » = épreuve où le bloc est évalué (lien technique avec le diplôme)
+      type: "criteres_referentiel",   // PAS une grille d'examen
+      titre: "Bloc 4A — critères du référentiel (évalué à l'E2)",
+      note: "Pas de grille nationale d'E2 : la grille change à chaque sujet.",
       source: "Référentiel du Bac Pro MCV (CERPEG en ligne) — « Critères d'évaluation du groupe » du bloc 4A, mot pour mot",
       // La grille d'E2 varie selon les sujets : pas de grille nationale fixe.
       // Critères = officiels (bloc entier) ; rattachement à une compétence et descripteurs
@@ -309,7 +312,10 @@ const GRILLES = {
       ]
     },
     {
-      id: "E2", option: "PVOC",
+      id: "E2", option: "PVOC",   // « id » = épreuve où le bloc est évalué (lien technique avec le diplôme)
+      type: "criteres_referentiel",   // PAS une grille d'examen
+      titre: "Bloc 4B — critères du référentiel (évalué à l'E2)",
+      note: "Pas de grille nationale d'E2 : la grille change à chaque sujet.",
       source: "Référentiel du Bac Pro MCV (CERPEG en ligne) — « Critères d'évaluation du groupe » du bloc 4B, mot pour mot",
       // La grille d'E2 varie selon les sujets : pas de grille nationale fixe.
       // Critères = officiels (bloc entier) ; rattachement à une compétence et descripteurs

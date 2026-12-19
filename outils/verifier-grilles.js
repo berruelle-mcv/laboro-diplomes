@@ -24,6 +24,7 @@ fs.readdirSync(dossier).filter((f) => f.endsWith(".js")).forEach((f) => {
     Object.values(ed.blocs_par_option || {}).forEach((l) => l.forEach((b) => { if (!blocs.includes(b)) blocs.push(b); }));
     const attendues = D.competences.filter((c) => blocs.includes(c.bloc)).map((c) => c.code);
     e.criteres.forEach((c, i) => {
+      if (e.type === "criteres_referentiel") ok(e.titre && e.note && e.descripteurs_officiels === false, e.id + " : critères du référentiel sans titre, note ou mention descripteurs_officiels: false");
       const nom = e.id + (e.situation ? " situation " + e.situation : "") + " critère " + (i + 1);
       ok(c.competence === null ? !!c.rubrique : attendues.includes(c.competence), nom + " : compétence « " + c.competence + " » hors des blocs de l'épreuve");
       ok(c.critere && c.indicateurs !== undefined, nom + " : critère manquant");
