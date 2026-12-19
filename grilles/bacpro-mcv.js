@@ -7,7 +7,9 @@
 //   - ANNEXE 3 — Grille E31 CCF (2022)
 //   - ANNEXE 6 — Grille E32 CCF (2022)
 //   - ANNEXE 9 et ANNEXE 10 — Grilles E33 CCF, situations 1 et 2 (2022)
-//   À compléter : E2 option A, E2 option B.
+//   - E2 (options A et B) : pas de grille nationale (varie selon les sujets) → critères officiels
+//     du groupe (référentiel) + descripteurs construits par LABORO (descripteurs_officiels: false),
+//     validés par Pascal le 19/12/2026 pour le Bac Pro MCV.
 //
 //   Chaque critère : compétence (code de bacpro-mcv, null pour « Communication »,
 //   évaluée dans chaque grille), critère et indicateurs (page « Critères et
@@ -265,6 +267,76 @@ const GRILLES = {
             "Communique clairement, utilise un support numérique adapté",
             "Réalise une communication structurée et professionnelle en utilisant un support numérique attractif"
           ] }
+      ]
+    },
+    {
+      id: "E2", option: "AGEC",
+      source: "Référentiel du Bac Pro MCV (CERPEG en ligne) — « Critères d'évaluation du groupe » du bloc 4A, mot pour mot",
+      // La grille d'E2 varie selon les sujets : pas de grille nationale fixe.
+      // Critères = officiels (bloc entier) ; rattachement à une compétence et descripteurs
+      // = CONSTRUITS PAR LABORO sur le modèle des grilles E31-E33, validés par Pascal le 19/12/2026
+      // pour le Bac Pro MCV (une autre filière sera traitée à part).
+      descripteurs_officiels: false,
+      criteres: [
+        { competence: "C4A.1", critere: "Respect des délais de passation des commandes au meilleur rapport coût/prestation", indicateurs: null,
+          descripteurs: ["Ne passe pas de commande", "Passe des commandes hors délais ou sans comparer les coûts", "Passe les commandes dans les délais en tenant compte des coûts et des contraintes", "Passe les commandes dans les délais au meilleur rapport coût/prestation et en assure le suivi (relances, retours fournisseurs)"] },
+        { competence: "C4A.1", critere: "Réduction des ruptures, des surstocks et de la démarque", indicateurs: null,
+          descripteurs: ["Ne suit pas l'état des stocks", "Renseigne l'état des stocks sans repérer les ruptures, les surstocks ou la démarque", "Renseigne l'état des stocks et repère les ruptures, les surstocks et la démarque", "Analyse l'état des stocks, identifie les causes et les conséquences de la démarque et propose des solutions adaptées"] },
+        { competence: "C4A.1", critere: "Propositions argumentées de nouveaux fournisseurs", indicateurs: null,
+          descripteurs: ["Ne propose pas de fournisseur", "Propose un fournisseur sans argumenter son choix", "Propose un fournisseur en argumentant à partir de critères de sélection", "Propose et compare plusieurs fournisseurs en argumentant à partir de critères de sélection pertinents"] },
+        { competence: "C4A.1", critere: "Pertinence de l'utilisation des outils d'aide à la décision", indicateurs: null,
+          descripteurs: ["N'utilise pas les outils d'aide à la décision", "Utilise les outils de façon approximative ou en commettant des erreurs", "Utilise correctement les outils d'aide à la décision (cadencier, tableau de bord, logiciel de gestion)", "Utilise correctement les outils d'aide à la décision et en tire des conclusions pour décider"] },
+        { competence: "C4A.2", critere: "Respect des recommandations du siège en matière d'aménagement de l'espace de vente", indicateurs: null,
+          descripteurs: ["Ne respecte pas les recommandations du siège", "Respecte partiellement les recommandations du siège", "Respecte les recommandations du siège", "Respecte les recommandations du siège et en explique les enjeux commerciaux"] },
+        { competence: "C4A.2", critere: "Adaptation de l'aménagement en fonction des attentes des clients et/ou du contexte", indicateurs: null,
+          descripteurs: ["N'adapte pas l'aménagement", "Adapte l'aménagement sans tenir compte des attentes des clients ou du contexte", "Adapte l'aménagement aux attentes des clients et/ou au contexte", "Adapte l'aménagement aux attentes des clients et au contexte, analyse son attractivité et met en place des actions de remédiation"] },
+        { competence: "C4A.2", critere: "Mise en place de facteurs d'ambiance appropriés", indicateurs: null,
+          descripteurs: ["Ne met pas en place de facteurs d'ambiance", "Met en place des facteurs d'ambiance peu adaptés à l'offre ou à la clientèle", "Met en place des facteurs d'ambiance adaptés à l'offre et à la clientèle", "Met en place des facteurs d'ambiance adaptés et cohérents, sur le lieu de vente comme sur le site marchand"] },
+        { competence: "C4A.2", critere: "Information sur le lieu de vente ou sur le site marchand conforme aux recommandations, visible, compréhensible et utile pour le client", indicateurs: null,
+          descripteurs: ["Ne met pas en place d'information", "Met en place une information incomplète, peu visible ou non conforme", "Met en place une information conforme, visible et compréhensible", "Met en place une information conforme, visible, compréhensible et utile, en adéquation avec l'offre et la clientèle"] },
+        { competence: "C4A.2", critere: "Respect des règles d'hygiène, de sécurité et d'économies d'efforts", indicateurs: null,
+          descripteurs: ["Ne respecte pas les règles d'hygiène, de sécurité et d'économies d'efforts", "Respecte partiellement les règles", "Respecte les règles d'hygiène, de sécurité et d'économies d'efforts", "Respecte scrupuleusement les règles et veille à leur respect dans l'unité commerciale"] },
+        { competence: "C4A.3", critere: "Contribution aux actions commerciales engagées par l'entreprise afin de générer du trafic client", indicateurs: null,
+          descripteurs: ["Ne propose pas d'action commerciale", "Propose une action peu argumentée ou peu cohérente avec les objectifs", "Propose une action argumentée et cohérente avec les objectifs", "Propose une action argumentée, cohérente avec les objectifs, et en organise la mise en œuvre"] },
+        { competence: "C4A.3", critere: "Cohérence des initiatives locales avec les objectifs, les produits, les cibles, les attentes du client et dans le respect des contraintes légales", indicateurs: null,
+          descripteurs: ["Ne tient compte ni des objectifs ni des cibles", "Tient compte partiellement des objectifs, des cibles ou des contraintes légales", "Propose des initiatives cohérentes avec les objectifs, les produits et les cibles, dans le respect des contraintes légales", "Propose des initiatives cohérentes et conformes, en respectant les recommandations de l'enseigne et en s'appuyant sur les attentes du client"] },
+        { competence: "C4A.3", critere: "Cohérence des choix des moyens d'information et de communication, avec les objectifs commerciaux et financiers", indicateurs: null,
+          descripteurs: ["Ne choisit pas de support de communication", "Choisit des supports peu adaptés ou non conformes à la règlementation", "Choisit des supports conformes à la règlementation et attractifs pour les clients", "Choisit des supports conformes et attractifs pour les clients actuels et potentiels, y compris sur les sites marchands et les réseaux sociaux, en tenant compte du budget"] },
+        { competence: "C4A.3", critere: "Qualité des comptes rendus effectués", indicateurs: null,
+          descripteurs: ["Ne rend pas compte", "Rend compte de façon incomplète ou imprécise", "Rend un compte rendu complet et clair", "Rend un compte rendu complet, clair et structuré, utile à la décision"] },
+        { competence: "C4A.3", critere: "Pertinence de l'analyse des résultats/performances", indicateurs: null,
+          descripteurs: ["N'analyse pas les résultats", "Relève des résultats sans les analyser", "Analyse les performances commerciales et financières à l'aide de tableaux de bord", "Analyse les performances à l'aide de tableaux de bord et propose des axes d'amélioration justifiés"] }
+      ]
+    },
+    {
+      id: "E2", option: "PVOC",
+      source: "Référentiel du Bac Pro MCV (CERPEG en ligne) — « Critères d'évaluation du groupe » du bloc 4B, mot pour mot",
+      // La grille d'E2 varie selon les sujets : pas de grille nationale fixe.
+      // Critères = officiels (bloc entier) ; rattachement à une compétence et descripteurs
+      // = CONSTRUITS PAR LABORO sur le modèle des grilles E31-E33, validés par Pascal le 19/12/2026
+      // pour le Bac Pro MCV (une autre filière sera traitée à part).
+      descripteurs_officiels: false,
+      criteres: [
+        { competence: "C4B.1", critere: "Pertinence de l'utilisation du système d'information commercial", indicateurs: null,
+          descripteurs: ["N'utilise pas le SIC", "Extrait des informations du SIC sans les sélectionner ni les analyser", "Sélectionne, traite et analyse les informations utiles et met à jour le SIC", "Sélectionne, traite et analyse les informations, repère les informations manquantes et en tire des conclusions exploitables"] },
+        { competence: "C4B.2", critere: "Cohérence du choix de la cible avec le contexte", indicateurs: null,
+          descripteurs: ["Ne définit pas de cible", "Définit une cible imprécise ou peu cohérente avec le contexte", "Définit une cible selon des critères précis et cohérents avec le contexte", "Définit une cible selon des critères précis et pertinents, en cohérence avec la stratégie de l'organisation et les moyens alloués"] },
+        { competence: "C4B.2", critere: "Adéquation de l'action de prospection avec les moyens humains, financiers et matériels disponibles", indicateurs: null,
+          descripteurs: ["Ne tient pas compte des moyens disponibles", "Tient compte partiellement des moyens ou fixe des objectifs irréalistes", "Fixe des objectifs réalistes en tenant compte des moyens humains, financiers et matériels", "Fixe des objectifs quantitatifs et qualitatifs réalistes, tient compte de tous les moyens et des contraintes budgétaires"] },
+        { competence: "C4B.3", critere: "Adaptation des techniques et des outils de prospection mis en œuvre", indicateurs: null,
+          descripteurs: ["Ne mobilise ni technique ni outil de prospection", "Mobilise des techniques ou des outils peu adaptés à la cible ou aux objectifs", "Mobilise des techniques et des outils adaptés à la cible et aux objectifs (plan de tournée, fichier, argumentaire)", "Mobilise des techniques et des outils adaptés, les planifie selon un calendrier précis et complet et les ajuste au besoin"] },
+        { competence: "C4B.3", critere: "Efficacité de la communication commerciale à distance et en face-à-face", indicateurs: null,
+          descripteurs: ["N'établit pas le contact avec le prospect", "Établit le contact sans identifier les besoins ni argumenter de façon adaptée", "Établit le contact, identifie les besoins, argumente et traite les objections", "Établit une relation personnalisée et de confiance, identifie les besoins, argumente, traite les objections et conclut"] },
+        { competence: "C4B.4", critere: "Qualité de la mise à jour et de l'exploitation des données obtenues lors des contacts", indicateurs: null,
+          descripteurs: ["Ne met pas à jour le fichier prospects", "Met à jour le fichier prospects de façon incomplète", "Met à jour le fichier prospects avec rigueur et qualifie les contacts", "Met à jour le fichier avec rigueur, qualifie les contacts et définit des actions adaptées et hiérarchisées"] },
+        { competence: "C4B.4", critere: "Pertinence de l'analyse des résultats de l'opération", indicateurs: null,
+          descripteurs: ["N'analyse pas les résultats", "Mesure les résultats sans les comparer aux objectifs", "Mesure et analyse les résultats et les écarts par rapport aux objectifs", "Mesure et analyse les résultats et les écarts, en identifie et explicite les causes"] },
+        { competence: "C4B.4", critere: "Réalisme des actions correctives proposées", indicateurs: null,
+          descripteurs: ["Ne propose pas d'action corrective", "Propose des actions correctives peu réalistes ou sans lien avec les écarts", "Propose des actions correctives adaptées aux écarts constatés", "Propose des actions correctives adaptées, réalistes et justifiées par l'analyse des écarts"] },
+        { competence: "C4B.4", critere: "Qualité du compte rendu professionnel", indicateurs: null,
+          descripteurs: ["Ne rend pas compte", "Rend compte de façon incomplète ou imprécise", "Rend un compte rendu clair et objectif", "Rend un compte rendu clair, objectif et structuré, utile à la décision"] },
+        { competence: "C4B.5", critere: "Attractivité de la présentation de l'offre commerciale", indicateurs: null,
+          descripteurs: ["Ne met pas en valeur l'offre", "Met en valeur l'offre de façon peu attractive", "Met en valeur l'offre de façon attractive, dans le respect de l'image de l'entreprise", "Met en valeur l'offre de façon attractive et adaptée au lieu (salon, show-room, chez le client, site marchand, réseaux sociaux), dans le respect de l'image de l'entreprise"] }
       ]
     }
   ]
