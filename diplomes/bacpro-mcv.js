@@ -29,7 +29,7 @@
 const DIPLOME = {
   id: "bacpro-mcv",
   nom: "Bac Pro Métiers du Commerce et de la Vente",
-  version: "2026-12-19d",
+  version: "2026-12-19e",
   bibliotheque: {
     reference: "Arrêté du 17 décembre 2018 (NOR MENE1834577A), options A et B — intitulés contrôlés sur ressources.cerpeg.fr/referentiels/bacpro-mcv-referentiel-en-ligne (19/12/2026)",
     sources: ["mcv-91/data/diplome.js (2026-12-10, lots 1 à 6)", "laboro-auto/data/diplome.js (2026-12-10, lots 1 à 6)"],
@@ -96,6 +96,19 @@ const DIPLOME = {
   // Compétences hors blocs d'épreuve : aucune en 1ère / Terminale (l'accueil est en 2nde).
   transversales: [],
 
+  // Degrés de maîtrise : grilles d'évaluation officielles (E31, E32, E33 en CCF ; E2 ponctuel),
+  // « 1 : Novice / 2 : Débrouillé / 3 : Averti / 4 : Expert » ; NT = non traité.
+  // Décision de Pascal (19/12/2026) : niveau de l'élève exprimé avec ces degrés.
+  // Seuils de passage d'un degré à l'autre dans LABORO : à fixer (pas encore utilisés par le moteur).
+  degres_maitrise: {
+    source: "Grilles d'évaluation nationales du Bac Pro MCV (E31, E32, E33 en CCF ; E2)",
+    degres: [
+      { n: 1, label: "Novice" }, { n: 2, label: "Débrouillé" }, { n: 3, label: "Averti" }, { n: 4, label: "Expert" }
+    ],
+    non_traite: "NT"
+  },
+
+  // Paliers = difficulté des missions et déblocage : outil LABORO, PAS une notion officielle.
   paliers: [1, 2, 3, 4],
   palier_reserve: { 4: "term" },
 

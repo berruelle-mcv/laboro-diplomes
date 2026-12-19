@@ -20,7 +20,7 @@
 const DIPLOME = {
   id: "2nde-fmrc",
   nom: "Seconde professionnelle — Famille des métiers de la relation client",
-  version: "2026-12-19",
+  version: "2026-12-19b",
   bibliotheque: {
     reference: "Vademecum « Ressources pour la classe de seconde professionnelle — Famille des métiers de la relation client », septembre 2019, p. 6-9",
     codes: "RC1 à RC3.3 : codes techniques LABORO (le texte officiel n'en a pas), dans l'ordre du document",
@@ -69,7 +69,19 @@ const DIPLOME = {
   sous_competences: {},
   transversales: [],
 
-  // Paliers : pratique actuelle de la 2nde (missions de paliers 1 et 2) — le référentiel n'en dit rien.
+  // Degrés de maîtrise : le vademecum de 2nde n'en prescrit pas. Décision de Pascal (19/12/2026) :
+  // même échelle que les grilles officielles du Bac Pro, pour que l'élève garde la même
+  // échelle de la 2nde à la Terminale. Seuils : à fixer.
+  degres_maitrise: {
+    source: "Repris des grilles d'évaluation nationales du Bac Pro MCV (non prescrit en 2nde)",
+    degres: [
+      { n: 1, label: "Novice" }, { n: 2, label: "Débrouillé" }, { n: 3, label: "Averti" }, { n: 4, label: "Expert" }
+    ],
+    non_traite: "NT"
+  },
+
+  // Paliers = difficulté des missions (outil LABORO, pas une notion officielle).
+  // Décision de Pascal (19/12/2026) : paliers 1 et 2 seulement en 2nde (élèves débutants, souvent fragiles).
   paliers: [1, 2],
   palier_reserve: {},
 

@@ -80,7 +80,9 @@ function filtrer(B, idsProfils, optionsBanque) {
   return {
     id: B.id, nom: B.nom, version: B.version,
     niveaux, options, profils, blocs, competences,
-    sous_competences: sous, transversales, paliers, palier_reserve: reserve,
+    sous_competences: sous, transversales,
+    ...(B.degres_maitrise ? { degres_maitrise: B.degres_maitrise } : {}),
+    paliers, palier_reserve: reserve,
     options_missions, epreuves
   };
 }

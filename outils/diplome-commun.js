@@ -101,6 +101,13 @@ function verifier(D) {
     exiger(niveaux.includes(D.palier_reserve[k]), "palier_reserve : niveau inconnu « " + D.palier_reserve[k] + " »");
   });
 
+  // Degrés de maîtrise (facultatif) : liste ordonnée 1…n, intitulés présents
+  if (D.degres_maitrise) {
+    const dg = D.degres_maitrise.degres || [];
+    exiger(D.degres_maitrise.source, "degres_maitrise : source manquante");
+    exiger(dg.length >= 2 && dg.every((d, i) => d.n === i + 1 && d.label), "degres_maitrise : degrés 1…n avec intitulés attendus");
+  }
+
   // Options des missions
   options.forEach((o) => exiger(D.options_missions.includes(o), "options_missions : option « " + o + " » manquante"));
 
