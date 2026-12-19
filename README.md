@@ -5,7 +5,7 @@ chaque plateforme reçoit un `data/diplome.js` **généré** avec les profils qu
 
 | Entrée | État | Profils |
 |---|---|---|
-| `bacpro-mcv` | v1 (19/12/2026), à valider par Pascal | 1ere-AGEC, Term-AGEC, 1ere-PVOC, Term-PVOC |
+| `bacpro-mcv` | v 2026-12-19b — bloc 4 détaillé et intitulés officiels validés par Pascal | 1ere-AGEC, Term-AGEC, 1ere-PVOC, Term-PVOC |
 | `2nde-fmrc` | à rédiger avec Pascal | 2nde |
 
 ## Règles
@@ -13,8 +13,9 @@ chaque plateforme reçoit un `data/diplome.js` **généré** avec les profils qu
   actuelles (MCV, Auto) gardent leurs codes historiques et leur propre `data/diplome.js` : pas de migration.
 - **Structure seulement** (niveaux, options, profils, blocs, compétences, paliers, épreuves).
   L'habillage (postes, messages, postures) est dans le `data/univers.js` de chaque plateforme.
-- Même format que `data/diplome.js` du moteur, plus : `label` (intitulé du référentiel) et
-  `label_court` (intitulé de la grille) des compétences, `intitule_officiel` des épreuves,
+- **Intitulés du référentiel uniquement**, jamais d'abrégé inventé (décision de Pascal, 19/12/2026).
+- Même format que `data/diplome.js` du moteur, plus : `label` (intitulé du référentiel) des
+  compétences, `activite` des blocs (référentiel des activités), `intitule_officiel` des épreuves,
   `bibliotheque` (référence réglementaire, sources, entrée précédente du cursus).
 - Les décisions pédagogiques (profils, coefficients, intitulés) sont celles de Pascal.
 

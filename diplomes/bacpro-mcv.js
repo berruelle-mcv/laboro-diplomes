@@ -15,10 +15,13 @@
 //     pas migrées : elles gardent leur propre data/diplome.js.
 //   - Bloc 4 : les compétences du référentiel sont dans la grille
 //     (C4A.1 à C4A.3, C4B.1 à C4B.5), comme sur LABORO Auto — plus de
-//     regroupement en « G4A » / « G4B ».           [À VALIDER PAR PASCAL]
+//     regroupement en « G4A » / « G4B » (décision de Pascal, 19/12 : coller au référentiel).
 //   - La 2nde n'est pas ici : elle a sa propre entrée (2nde famille des
 //     métiers de la relation client, commune aux Bac Pro MCV et Accueil).
-//   - label / label_court : intitulé du référentiel / intitulé court de la grille.
+//   - Intitulés : UNIQUEMENT ceux du référentiel (décision de Pascal, 19/12/2026 :
+//     « le référentiel est la référence ») — aucun intitulé abrégé inventé.
+//     blocs[].label = bloc de compétences ; blocs[].activite = activité du
+//     référentiel des activités professionnelles.
 //
 //   Ici : la STRUCTURE seulement. L'habillage (postes, messages, postures)
 //   reste dans l'univers de chaque plateforme (data/univers.js).
@@ -26,7 +29,7 @@
 const DIPLOME = {
   id: "bacpro-mcv",
   nom: "Bac Pro Métiers du Commerce et de la Vente",
-  version: "2026-12-19",
+  version: "2026-12-19b",
   bibliotheque: {
     reference: "Arrêté du 17 décembre 2018 (NOR MENE1834577A), options A et B",
     sources: ["mcv-91/data/diplome.js (2026-12-10, lots 1 à 6)", "laboro-auto/data/diplome.js (2026-12-10, lots 1 à 6)"],
@@ -58,33 +61,33 @@ const DIPLOME = {
 
   // filtre = préfixe des codes de compétences du bloc (menu « compétence » de Mes missions)
   blocs: [
-    { id: "G1",  label: "Conseiller et vendre", filtre: "C1", libelle_menu: "Bloc 1 — Conseiller et vendre" },
-    { id: "G2",  label: "Suivre les ventes", filtre: "C2", libelle_menu: "Bloc 2 — Suivre les ventes" },
-    { id: "G3",  label: "Fidéliser la clientèle et développer la relation client", filtre: "C3", libelle_menu: "Bloc 3 — Fidéliser la clientèle et développer la relation client" },
-    { id: "G4A", label: "Animer et gérer l'espace commercial", filtre: "C4A", libelle_menu: "Bloc 4A — Animer et gérer l'espace commercial", option: "AGEC" },
-    { id: "G4B", label: "Prospecter et valoriser l'offre commerciale", filtre: "C4B", libelle_menu: "Bloc 4B — Prospecter et valoriser l'offre commerciale", option: "PVOC" }
+    { id: "G1",  label: "Conseiller et vendre", activite: "Conseil et vente", filtre: "C1", libelle_menu: "Bloc 1 — Conseiller et vendre" },
+    { id: "G2",  label: "Suivre les ventes", activite: "Suivi des ventes", filtre: "C2", libelle_menu: "Bloc 2 — Suivre les ventes" },
+    { id: "G3",  label: "Fidéliser la clientèle et développer la relation client", activite: "Fidélisation de la clientèle et développement de la relation client", filtre: "C3", libelle_menu: "Bloc 3 — Fidéliser la clientèle et développer la relation client" },
+    { id: "G4A", label: "Animer et gérer l'espace commercial", activite: "Animation et gestion de l'espace commercial", filtre: "C4A", libelle_menu: "Bloc 4A — Animer et gérer l'espace commercial", option: "AGEC" },
+    { id: "G4B", label: "Prospecter et valoriser l'offre commerciale", activite: "Prospection et valorisation de l'offre commerciale", filtre: "C4B", libelle_menu: "Bloc 4B — Prospecter et valoriser l'offre commerciale", option: "PVOC" }
   ],
 
   // Grille : code = code officiel (= code porté par les missions des nouvelles plateformes)
   competences: [
-    { code: "C1.1",  bloc: "G1",  code_officiel: "C1.1",  label: "Assurer la veille commerciale", label_court: "Veille commerciale" },
-    { code: "C1.2",  bloc: "G1",  code_officiel: "C1.2",  label: "Réaliser la vente dans un cadre omnicanal", label_court: "Vente omnicanale" },
-    { code: "C1.3",  bloc: "G1",  code_officiel: "C1.3",  label: "Assurer l'exécution de la vente", label_court: "Exécution de la vente" },
-    { code: "C2.1",  bloc: "G2",  code_officiel: "C2.1",  label: "Assurer le suivi de la commande du produit et/ou du service", label_court: "Suivi de la commande" },
-    { code: "C2.2",  bloc: "G2",  code_officiel: "C2.2",  label: "Mettre en œuvre le ou les services associés", label_court: "Services associés" },
-    { code: "C2.3",  bloc: "G2",  code_officiel: "C2.3",  label: "Traiter les retours et les réclamations du client", label_court: "Réclamations client" },
-    { code: "C2.4",  bloc: "G2",  code_officiel: "C2.4",  label: "Mesurer et analyser la satisfaction du client", label_court: "Satisfaction client" },
-    { code: "C3.1",  bloc: "G3",  code_officiel: "C3.1",  label: "Traiter et exploiter l'information ou le contact client", label_court: "Info & contact client" },
-    { code: "C3.2",  bloc: "G3",  code_officiel: "C3.2",  label: "Contribuer à des actions de fidélisation et de développement de la relation client", label_court: "Actions de fidélisation" },
-    { code: "C3.3",  bloc: "G3",  code_officiel: "C3.3",  label: "Évaluer les actions de fidélisation et de développement de la relation client", label_court: "Évaluation fidélisation" },
-    { code: "C4A.1", bloc: "G4A", code_officiel: "C4A.1", label: "Assurer les opérations préalables à la vente", label_court: "Opérations préalables à la vente" },
-    { code: "C4A.2", bloc: "G4A", code_officiel: "C4A.2", label: "Rendre l'unité commerciale attractive et fonctionnelle", label_court: "Unité commerciale attractive" },
-    { code: "C4A.3", bloc: "G4A", code_officiel: "C4A.3", label: "Développer la clientèle", label_court: "Développer la clientèle" },
-    { code: "C4B.1", bloc: "G4B", code_officiel: "C4B.1", label: "Rechercher et analyser les informations à des fins d'exploitation", label_court: "Rechercher et analyser les informations" },
-    { code: "C4B.2", bloc: "G4B", code_officiel: "C4B.2", label: "Participer à la conception d'une opération de prospection", label_court: "Concevoir une prospection" },
-    { code: "C4B.3", bloc: "G4B", code_officiel: "C4B.3", label: "Mettre en œuvre une opération de prospection", label_court: "Mettre en œuvre une prospection" },
-    { code: "C4B.4", bloc: "G4B", code_officiel: "C4B.4", label: "Suivre et évaluer l'action de prospection", label_court: "Suivre et évaluer la prospection" },
-    { code: "C4B.5", bloc: "G4B", code_officiel: "C4B.5", label: "Valoriser les produits et/ou les services", label_court: "Valoriser l'offre" }
+    { code: "C1.1",  bloc: "G1",  code_officiel: "C1.1",  label: "Assurer la veille commerciale" },
+    { code: "C1.2",  bloc: "G1",  code_officiel: "C1.2",  label: "Réaliser la vente dans un cadre omnicanal" },
+    { code: "C1.3",  bloc: "G1",  code_officiel: "C1.3",  label: "Assurer l'exécution de la vente" },
+    { code: "C2.1",  bloc: "G2",  code_officiel: "C2.1",  label: "Assurer le suivi de la commande du produit et/ou du service" },
+    { code: "C2.2",  bloc: "G2",  code_officiel: "C2.2",  label: "Mettre en œuvre le ou les services associés" },
+    { code: "C2.3",  bloc: "G2",  code_officiel: "C2.3",  label: "Traiter les retours et les réclamations du client" },
+    { code: "C2.4",  bloc: "G2",  code_officiel: "C2.4",  label: "Mesurer et analyser la satisfaction du client" },
+    { code: "C3.1",  bloc: "G3",  code_officiel: "C3.1",  label: "Traiter et exploiter l'information ou le contact client" },
+    { code: "C3.2",  bloc: "G3",  code_officiel: "C3.2",  label: "Contribuer à des actions de fidélisation et de développement de la relation client" },
+    { code: "C3.3",  bloc: "G3",  code_officiel: "C3.3",  label: "Évaluer les actions de fidélisation et de développement de la relation client" },
+    { code: "C4A.1", bloc: "G4A", code_officiel: "C4A.1", label: "Assurer les opérations préalables à la vente" },
+    { code: "C4A.2", bloc: "G4A", code_officiel: "C4A.2", label: "Rendre l'unité commerciale attractive et fonctionnelle" },
+    { code: "C4A.3", bloc: "G4A", code_officiel: "C4A.3", label: "Développer la clientèle" },
+    { code: "C4B.1", bloc: "G4B", code_officiel: "C4B.1", label: "Rechercher et analyser les informations à des fins d'exploitation" },
+    { code: "C4B.2", bloc: "G4B", code_officiel: "C4B.2", label: "Participer à la conception d'une opération de prospection" },
+    { code: "C4B.3", bloc: "G4B", code_officiel: "C4B.3", label: "Mettre en œuvre une opération de prospection" },
+    { code: "C4B.4", bloc: "G4B", code_officiel: "C4B.4", label: "Suivre et évaluer l'action de prospection" },
+    { code: "C4B.5", bloc: "G4B", code_officiel: "C4B.5", label: "Valoriser les produits et/ou les services" }
   ],
 
   // Codes officiels dans la grille : aucun regroupement.
