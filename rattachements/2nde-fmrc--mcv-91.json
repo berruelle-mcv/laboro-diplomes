@@ -1,0 +1,179 @@
+{
+ "_lisez_moi": [
+  "Rattachement des missions d'une banque (site modèle) aux compétences d'un diplôme de la bibliothèque.",
+  "Diplôme : 2nde-fmrc (codes techniques RC… : le vademecum n'a pas de codes). Banque : missions du site mcv-91.",
+  "Décisions de Pascal du 20/12/2026 (définitions des 3 métiers, rattachements vérifiés contre les correspondances du vademecum p. 7-9, 9 missions de niveau 1ère retirées).",
+  "axe = métier de la famille (accueil | commerce | vente) ; comp = compétence principale ; aussi = compétences aussi travaillées (pas encore rattachées à un critère précis).",
+  "Utilisé par l'outil de création de plateforme : seules ces missions sont reprises, avec ce rattachement."
+ ],
+ "diplome": "2nde-fmrc",
+ "banque": "mcv-91",
+ "valide_le": "2026-12-20",
+ "missions": {
+  "ACC1": {
+   "axe": "accueil",
+   "comp": "RC1.1",
+   "aussi": []
+  },
+  "ACC2": {
+   "axe": "accueil",
+   "comp": "RC1.1",
+   "aussi": [
+    "RC3.3"
+   ]
+  },
+  "ACC3": {
+   "axe": "accueil",
+   "comp": "RC1.1",
+   "aussi": [
+    "RC2.2"
+   ]
+  },
+  "ACC4": {
+   "axe": "accueil",
+   "comp": "RC1.1",
+   "aussi": []
+  },
+  "ACC5": {
+   "axe": "accueil",
+   "comp": "RC1.1",
+   "aussi": []
+  },
+  "ACC6": {
+   "axe": "accueil",
+   "comp": "RC3.2",
+   "aussi": [
+    "RC3.3"
+   ]
+  },
+  "M011": {
+   "axe": "accueil",
+   "comp": "RC3.2",
+   "aussi": [
+    "RC2.2"
+   ]
+  },
+  "ACC7": {
+   "axe": "accueil",
+   "comp": "RC1.1",
+   "aussi": [
+    "RC1.4"
+   ]
+  },
+  "ACC8": {
+   "axe": "accueil",
+   "comp": "RC1.3",
+   "aussi": [
+    "RC1.1"
+   ]
+  },
+  "ACC-P2": {
+   "axe": "accueil",
+   "comp": "RC1.1",
+   "aussi": [
+    "RC2.2"
+   ]
+  },
+  "ACC-P3": {
+   "axe": "accueil",
+   "comp": "RC1.1",
+   "aussi": [
+    "RC3.2"
+   ]
+  },
+  "M118": {
+   "axe": "accueil",
+   "comp": "RC3.3",
+   "aussi": []
+  },
+  "M002": {
+   "axe": "commerce",
+   "comp": "RC3.1",
+   "aussi": []
+  },
+  "M115": {
+   "axe": "commerce",
+   "comp": "RC3.1",
+   "aussi": [
+    "RC1.4"
+   ]
+  },
+  "M116": {
+   "axe": "commerce",
+   "comp": "RC3.1",
+   "aussi": []
+  },
+  "M003": {
+   "axe": "commerce",
+   "comp": "RC2.2",
+   "aussi": []
+  },
+  "M005": {
+   "axe": "commerce",
+   "comp": "RC2.1",
+   "aussi": []
+  },
+  "M010": {
+   "axe": "commerce",
+   "comp": "RC2.2",
+   "aussi": [
+    "RC3.2"
+   ]
+  },
+  "M013": {
+   "axe": "commerce",
+   "comp": "RC2.3",
+   "aussi": []
+  },
+  "SA1": {
+   "axe": "commerce",
+   "comp": "RC2.1",
+   "aussi": [
+    "RC1.4"
+   ]
+  },
+  "M012": {
+   "axe": "commerce",
+   "comp": "RC2.1",
+   "aussi": [
+    "RC1.4"
+   ]
+  },
+  "M001": {
+   "axe": "vente",
+   "comp": "RC1.2",
+   "aussi": [
+    "RC1.1"
+   ]
+  },
+  "M007": {
+   "axe": "vente",
+   "comp": "RC1.4",
+   "aussi": []
+  },
+  "M058": {
+   "axe": "vente",
+   "comp": "RC1.4",
+   "aussi": [
+    "RC1.2"
+   ]
+  },
+  "M059": {
+   "axe": "vente",
+   "comp": "RC3.2",
+   "aussi": [
+    "RC1.4"
+   ]
+  },
+  "M117": {
+   "axe": "vente",
+   "comp": "RC1.2",
+   "aussi": []
+  },
+  "M119": {
+   "axe": "vente",
+   "comp": "RC1.3",
+   "aussi": []
+  }
+ }
+}
